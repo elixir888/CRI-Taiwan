@@ -1,0 +1,7 @@
+results/
+restricted/
+private/
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
