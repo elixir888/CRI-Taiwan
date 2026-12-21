@@ -16,7 +16,7 @@ Data and R scripts for a 22-indicator Climate Risk Index (CRI) covering 158 dist
 
 ## Data availability
 
-Four indicators are not distributed: coastal erosion (redistribution permission not confirmed), heart disease, diabetes and health care facility density (HWDC access conditions). Full CRI reproduction requires authorized access to these four indicators. Public data alone support standardization and station-level interpolation cross-validation.
+Four indicators are not distributed: Coastal erosion data are not publicly distributed, as redistribution requires permission from the data provider, heart disease, diabetes and health care facility density (HWDC access conditions). Full CRI reproduction requires authorized access to these four indicators. Public data alone support standardization and station-level interpolation cross-validation.
 
 Sources and periods are listed in the data dictionary. Housing uses public MOI tax-registered residential unit statistics for 2023 Q4 (112Q4). NLSC district boundaries (dataset 7441) are distributed under Taiwan's Open Government Data License v1.0. USGS Landsat data are public domain; ESA WorldCover 2021 v200 (Zanaga et al., 2022) is CC BY 4.0. Other data retain their respective source terms. Cite the study and acknowledge the original providers.
 
