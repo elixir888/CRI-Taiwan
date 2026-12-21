@@ -1,0 +1,50 @@
+﻿Dataset,Variable,Definition,Unit,Period,Source
+District CSVs; Boundaries,TOWNCODE,Official district code; unique join key; read as text,text,,"NLSC/MOI, dataset 7441"
+District CSVs; Boundaries,City,Municipality label used in district analysis,text,,"NLSC/MOI, dataset 7441"
+District CSVs,District_Chinese,District name in Traditional Chinese,text,,"NLSC/MOI, dataset 7441"
+District CSVs,District,District name in English,text,,"NLSC/MOI, dataset 7441"
+Raw; Z-score; Supporting,LST_JJA_2022_2024_C,Median LST within administrative area,deg C,JJA 2022–2024,USGS Landsat 8/9 Collection 2 Tier 1 Level-2
+Raw; Z-score,Air_Temp_JJA_2022_C,Mean summer air temperature (municipality mean where no grid points),deg C,JJA 2022,TCCIP / NCDR
+Raw; Z-score,Storm_Surge_2024_m,Storm surge height (inland districts: zero),m,2024,CWA tide gauges
+Raw; Z-score,SSH_2019_2024_m,"Mean sea surface height, 10 km coastal buffer (inland: zero)",m,2019–2024,OAC NODASS HYCOM
+Raw; Z-score,Drought_Index_1960_2024,"Composite of five SPI-12 metrics, assigned by municipality",dimensionless,1960–2024,TCCIP
+Raw; Z-score,PM25_AnnualMean_2022_2025_ug_m3,PM2.5 annual mean concentration,ug/m3,2022–2025,MOENV air quality monitoring
+Raw; Z-score,PM25_Exceedance_2022_2025_pct,PM2.5 exceedance days (>35 ug/m3),%,2022–2025,MOENV air quality monitoring
+Raw; Z-score,O3_JJA_MDA8_Mean_2022_2025_ppb,Summer O3 MDA8 mean concentration,ppb,JJA 2022–2025,MOENV air quality monitoring
+Raw; Z-score,O3_JJA_Exceedance_2022_2025_pct,Summer O3 MDA8 exceedance days (>60 ppb),%,JJA 2022–2025,MOENV air quality monitoring
+Raw; Z-score; Supporting,Population_Density_2023_per_km2,Population / administrative area,persons/km2,December 2023,MOI household registration
+Raw; Z-score; Supporting,Housing_Unit_Density_2023Q4_per_km2,Housing units / administrative area,units/km2,2023 Q4,MOI Real Estate Information Platform (房屋稅籍住宅類數量)
+Raw; Z-score,Age65plus_2023_pct,Population aged 65 years and over,%,2023,MOI household registration
+Raw; Z-score,Under5_2023_pct,Population aged under 5 years,%,2023,MOI household registration
+Raw; Z-score,Female_2023_pct,Female population,%,2023,MOI household registration
+Raw; Z-score,Poverty_2023_pct,Population living below poverty line,%,2023,MOHW statistics
+Raw; Z-score,Age65plus_Living_Alone_2023_pct,Residents aged 65+ living alone / total population (%),%,2023,MOHW statistics
+Raw; Z-score,Disability_2023_pct,Population with disabilities,%,2023,MOHW open disability statistics
+Raw; Z-score,Low_Educational_Attainment_2023_pct,Residents aged 25+ below senior high school (%),%,2023,MOI household registration
+Supporting,Population_2023_count,District resident population,persons,December 2023,MOI household registration
+Supporting,Housing_Units_2023Q4_count,Tax-registered residential units,units,2023 Q4,MOI Real Estate Information Platform (房屋稅籍住宅類數量)
+Supporting,Administrative_Area_km2,Total administrative district area,km2,Study boundary vintage not recorded,"NLSC/MOI, dataset 7441"
+Supporting,BuiltUp_Area_km2,Built-up area (WorldCover class 50),km2,2021,"ESA WorldCover 2021 v200, class 50"
+Supporting (raw and z-score),LST_BuiltUp_JJA_2022_2024_C,Built-up summer LST,deg C,JJA 2022–2024,"USGS Landsat 8/9 Collection 2 Tier 1 Level-2; ESA WorldCover 2021 v200, class 50"
+Supporting (raw and z-score),Population_Density_BuiltUp_2023_per_km2,Total district population / built-up area,persons/km2,December 2023,"MOI household registration; ESA WorldCover 2021 v200, class 50"
+Supporting (raw and z-score),Housing_Unit_Density_BuiltUp_2023Q4_per_km2,Total district housing units / built-up area,units/km2,2023 Q4,MOI Real Estate Information Platform (房屋稅籍住宅類數量); ESA WorldCover 2021 v200
+Supporting,LST_Administrative_Coverage_pct,Administrative area with valid LST (%),%,JJA 2022–2024,USGS Landsat 8/9 Collection 2 Tier 1 Level-2
+Supporting,LST_BuiltUp_Coverage_pct,Built-up area with valid LST (%),%,JJA 2022–2024,"USGS Landsat 8/9 Collection 2 Tier 1 Level-2; ESA WorldCover 2021 v200, class 50"
+Supporting,LST_QA_Flag,QA flag for built-up LST coverage below 90%,category,JJA 2022–2024,"USGS Landsat 8/9 Collection 2 Tier 1 Level-2; ESA WorldCover 2021 v200, class 50"
+Supporting,LST_Coverage_Flag,CHECK if built-up LST coverage below 90%,category,JJA 2022–2024,"USGS Landsat 8/9 Collection 2 Tier 1 Level-2; ESA WorldCover 2021 v200, class 50"
+LOOCV,Year,Calendar year,year,2022–2025,MOENV air quality monitoring
+LOOCV,City,Municipality of monitoring station,text,2022–2025,MOENV air quality monitoring
+LOOCV,Station,Monitoring station name,text,2022–2025,MOENV air quality monitoring
+LOOCV,Station_ID,City | Station; unique with Year,text,2022–2025,MOENV air quality monitoring
+LOOCV,Easting_m,Projected easting (EPSG:3826),m,2022–2025,MOENV air quality monitoring
+LOOCV,Northing_m,Projected northing (EPSG:3826),m,2022–2025,MOENV air quality monitoring
+LOOCV,HAP1_PM25_AnnualMean_ugm3,Annual mean PM2.5 concentration,ug/m3,2022–2025,MOENV air quality monitoring
+LOOCV,HAP2_PM25_Exceedance_Pct,PM2.5 exceedance days (>35 ug/m3),%,2022–2025,MOENV air quality monitoring
+LOOCV,HAP3_O3_JJA_MDA8Mean_ppb,Summer mean O3 MDA8 concentration,ppb,2022–2025,MOENV air quality monitoring
+LOOCV,HAP4_O3_JJA_Exceedance_Pct,Summer O3 MDA8 exceedance days (>60 ppb),%,2022–2025,MOENV air quality monitoring
+LOOCV,SiteType,Monitoring site type,category,2022–2025,MOENV air quality monitoring
+LOOCV,N_PM25_Valid_Days,Valid PM2.5 days,days,2022–2025,MOENV air quality monitoring
+LOOCV,N_O3_Valid_Days,Valid O3 days,days,2022–2025,MOENV air quality monitoring
+LOOCV,N_O3_JJA_Valid_Days,Valid summer O3 days,days,2022–2025,MOENV air quality monitoring
+Boundaries,TOWNNAME,District name in Traditional Chinese,text,Original boundary release not recorded,"NLSC/MOI, dataset 7441"
+Boundaries,TOWNENG,District name in English,text,Original boundary release not recorded,"NLSC/MOI, dataset 7441"
