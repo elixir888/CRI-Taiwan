@@ -1,8 +1,8 @@
 ﻿Dataset,Variable,Definition,Unit,Period,Source
-District CSVs; Boundaries,TOWNCODE,Official district code; unique join key; read as text,text,,"NLSC/MOI, dataset 7441"
-District CSVs; Boundaries,City,Municipality label used in district analysis,text,,"NLSC/MOI, dataset 7441"
-District CSVs,District_Chinese,District name in Traditional Chinese,text,,"NLSC/MOI, dataset 7441"
-District CSVs,District,District name in English,text,,"NLSC/MOI, dataset 7441"
+District CSVs; Boundaries,TOWNCODE,Official district code; unique join key; read as text,text,March 2023 (boundary reference),"NLSC/MOI, dataset 7441 (March 2023; metadata revision 2023-03-13; filename version 1120317)"
+District CSVs; Boundaries,City,Municipality label used in district analysis,text,March 2023 (boundary reference),"NLSC/MOI, dataset 7441 (March 2023; metadata revision 2023-03-13; filename version 1120317)"
+District CSVs,District_Chinese,District name in Traditional Chinese,text,March 2023 (boundary reference),"NLSC/MOI, dataset 7441 (March 2023; metadata revision 2023-03-13; filename version 1120317)"
+District CSVs,District,District name in English,text,March 2023 (boundary reference),"NLSC/MOI, dataset 7441 (March 2023; metadata revision 2023-03-13; filename version 1120317)"
 Raw; Z-score; Supporting,LST_JJA_2022_2024_C,Median LST within administrative area,deg C,JJA 2022–2024,USGS Landsat 8/9 Collection 2 Tier 1 Level-2
 Raw; Z-score,Air_Temp_JJA_2022_C,Mean summer air temperature (municipality mean where no grid points),deg C,JJA 2022,TCCIP / NCDR
 Raw; Z-score,Storm_Surge_2024_m,Storm surge height (inland districts: zero),m,2024,CWA tide gauges
@@ -23,7 +23,7 @@ Raw; Z-score,Disability_2023_pct,Population with disabilities,%,2023,MOHW open d
 Raw; Z-score,Low_Educational_Attainment_2023_pct,Residents aged 25+ below senior high school (%),%,2023,MOI household registration
 Supporting,Population_2023_count,District resident population,persons,December 2023,MOI household registration
 Supporting,Housing_Units_2023Q4_count,Tax-registered residential units,units,2023 Q4,MOI Real Estate Information Platform (房屋稅籍住宅類數量)
-Supporting,Administrative_Area_km2,Total administrative district area,km2,Study boundary vintage not recorded,"NLSC/MOI, dataset 7441"
+Supporting,Administrative_Area_km2,Total administrative district area,km2,Study area; boundary vintage March 2023 (area statistics reference date not separately recorded),"NLSC/MOI, dataset 7441 (March 2023; metadata revision 2023-03-13; filename version 1120317)"
 Supporting,BuiltUp_Area_km2,Built-up area (WorldCover class 50),km2,2021,"ESA WorldCover 2021 v200, class 50"
 Supporting (raw and z-score),LST_BuiltUp_JJA_2022_2024_C,Built-up summer LST,deg C,JJA 2022–2024,"USGS Landsat 8/9 Collection 2 Tier 1 Level-2; ESA WorldCover 2021 v200, class 50"
 Supporting (raw and z-score),Population_Density_BuiltUp_2023_per_km2,Total district population / built-up area,persons/km2,December 2023,"MOI household registration; ESA WorldCover 2021 v200, class 50"
@@ -46,5 +46,8 @@ LOOCV,SiteType,Monitoring site type,category,2022–2025,MOENV air quality monit
 LOOCV,N_PM25_Valid_Days,Valid PM2.5 days,days,2022–2025,MOENV air quality monitoring
 LOOCV,N_O3_Valid_Days,Valid O3 days,days,2022–2025,MOENV air quality monitoring
 LOOCV,N_O3_JJA_Valid_Days,Valid summer O3 days,days,2022–2025,MOENV air quality monitoring
-Boundaries,TOWNNAME,District name in Traditional Chinese,text,Original boundary release not recorded,"NLSC/MOI, dataset 7441"
-Boundaries,TOWNENG,District name in English,text,Original boundary release not recorded,"NLSC/MOI, dataset 7441"
+Boundaries,TOWNNAME,District name in Traditional Chinese,text,March 2023 (boundary reference),"NLSC/MOI, dataset 7441 (March 2023; metadata revision 2023-03-13; filename version 1120317)"
+Boundaries,TOWNENG,District name in English,text,March 2023 (boundary reference),"NLSC/MOI, dataset 7441 (March 2023; metadata revision 2023-03-13; filename version 1120317)"
+Supporting,LST_observation_count_min,Minimum pixel-level valid Landsat observation count within district,observations,JJA 2022–2024,USGS Landsat 8/9 Collection 2 Tier 1 Level-2; Google Earth Engine
+Supporting,LST_observation_count_median,Median pixel-level valid Landsat observation count within district,observations,JJA 2022–2024,USGS Landsat 8/9 Collection 2 Tier 1 Level-2; Google Earth Engine
+Supporting,LST_observation_count_max,Maximum pixel-level valid Landsat observation count within district,observations,JJA 2022–2024,USGS Landsat 8/9 Collection 2 Tier 1 Level-2; Google Earth Engine
